@@ -63,3 +63,7 @@ skills/
   geet-audit/
     SKILL.md
 ```
+
+## License
+
+[MIT](LICENSE)
