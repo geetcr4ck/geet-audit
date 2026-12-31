@@ -1,5 +1,7 @@
 # geet-audit
 
+[![skills.sh](https://skills.sh/b/geetcr4ck/geet-audit)](https://www.skills.sh/geetcr4ck/geet-audit)
+
 A deep audit skill for AI coding agents: usability, transparency, privacy, and security of a GitHub project or website, with reproducible self-verification instructions for every finding.
 
 ## Install
